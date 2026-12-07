@@ -1,0 +1,115 @@
+<!doctype html><html lang=en dir=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>数据合成与蒸馏 | 正确即是废话，废话亦是正确</title><meta name=keywords content><meta name=description content="曾有一些神秘莫名人物指责广泛应用的 api 黑盒数据合成（广义“蒸馏”），他们声称这是“盗窃”和不光彩的行为。
+
+为了回应他们的这种污蔑，请让我们先来考虑下面的问题：
+
+人是否具备学习外部语料以获得知识/技能的权利？
+举个例子：一本教科书，作者拥有版权。读者是否可以阅读它以学会其中含有的知识/技能？
+或者，一段 Claude 输出的文本，用户是否可以学习它？是否可以将 Claude 用于教育领域？
+
+如果你的答案竟然是“不能”，我建议你立刻退学，或者将你高等教育中习得的技能还给老师 ;)
+如果我们真正达成了共识，又请观察下面这个问题：
+
+既然人可以学习，那么机器凭什么不能呢？
+
+我认为是没什么不能的。毕竟 A\ 等头部 AI 厂商从网上爬取语料训练的时候可是这么说的，我不过是复读他们的原话罢了。
+如果你认为不能，让我来猜猜你是怎么想的：
+
+版权。未经许可的使用构成侵权。
+
+那么让我们来考察一下：A\ 是美利坚合众国企业。它是否具备版权，遵循美国法律和司法解释/既有判例。
+在美国各地已有的版权法实践中，AI 的输出内容被认为不具备任何版权而直接进入公有领域。从版权/著作权角度主张所有权是站不住脚的。对这些内容的使用自然不需许可。
+并且，各家的 ToS 中明确声明转让一切（可能的）权利至生成这些内容的用户手中。
+
+ToS 中规定“不得用于竞品开发”。
+
+我们知道，ToS 的效力归属于合同法。而合同法是归属于各州的法律。
+在美国，联邦高于各州。联邦《版权法》明确规定不得主张的所有权，各州合同法也不得主张这种所有权存在。
+更何况，ToS 中明确转让了“一切权利（或可能的权利）”。所以这个禁止条款是非常可疑的。
+美国司法实践中，ToS 并不一定具备完全的效力。作为附加格式条款和常常的霸王条款，它非常容易因为显失公平而被削弱甚至宣布无效。
+哪怕我们退一步来说，假设 A\ 可以拒绝将这些输出用于竞品开发。但是在诉讼或者商业仲裁中，提起诉讼的一方需要承担举证责任。如果不能强有力的证明这些内容被用于某个神秘模型的预训练过程，这种诉讼或仲裁请求就是无效的。
+
+
+“搭便车”（不正当竞争 / 商业寄生）
+
+这种理论实在站不住脚。API 调用是付了钱的，而且是按原厂商自己定的商业价格付的，这叫公平交易，不叫白嫖。头部厂商当年爬全网数据时，给维基百科、Reddit、GitHub 的创作者分过哪怕一分钱的“研发成本”吗？现在自己成了巨人，就不许别人站肩膀了？
+
+拿‘人类看书学习’和‘机器蒸馏’做类比是偷换概念。AI 蒸馏可以在短时间内获得无限可复制的竞争能力。
+
+头部厂商在法庭上为自己辩护（如 OpenAI 应对《纽约时报》诉讼）时，恰恰一直在强调“AI 训练就等同于人类阅读和学习（Transformative Use / 转换性使用）”。如果“规模不同”能推翻“学习权”，那头部厂商爬全网数据在先，他们自己就先违法了。
+
+商业秘密与逆向工程
+
+公开售卖的服务，其公开输出怎么能叫“商业秘密”？如果一家餐厅把菜卖给顾客，顾客吃出里面有花椒和八角，回家自己炒了一盘一样的，这也算侵犯商业秘密和逆向工程吗？只要没有黑进你的服务器偷权重，仅仅观察公开的黑盒输出，在法律上很难被界定为窃取商业秘密。
+更进一步的，哪怕我们做最不利假设：黑盒数据合成属于逆向工程。但是按照美国最高法院判例、商业秘密法原则以及芯片/软件行业的成文法传统，对合法购买的公开商品进行逆向工程以理解其原理、开发竞品或实现互操作，本身就是美国联邦法律赋予开发者的正当权利！
+这些有史可查。著名的 Sega v. Accolade (1992) 和 Sony v. Connectix (2000) 案、经典的 Kewanee Oil Co. v. Bicron Corp. (1974) 和 Bonito Boats (1989) 案。美国 1984 年《半导体芯片保护法》（SCPA，对应 17 U.S.C. § 906）也专门有一个条款叫“逆向工程豁免”。"><meta name=author content><link rel=canonical href=https://litjohn.github.io/posts/about-distillation/><link crossorigin=anonymous href=/assets/css/stylesheet.b915ce98f9f65cca5e346b24fc336009b3608a3eeb24ce4b0e53c4500eba9374.css integrity="sha256-uRXOmPn2XMpeNGsk/DNgCbNgij7rJM5LDlPEUA66k3Q=" rel="preload stylesheet" as=style><link rel=icon href=https://litjohn.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://litjohn.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://litjohn.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://litjohn.github.io/apple-touch-icon.png><link rel=mask-icon href=https://litjohn.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate hreflang=en href=https://litjohn.github.io/posts/about-distillation/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29, 30, 32);--entry:rgb(46, 46, 51);--primary:rgb(218, 218, 219);--secondary:rgb(155, 156, 157);--tertiary:rgb(65, 66, 68);--content:rgb(196, 196, 197);--code-block-bg:rgb(46, 46, 51);--code-bg:rgb(55, 56, 62);--border:rgb(51, 51, 51)}.list{background:var(--theme)}.list:not(.dark)::-webkit-scrollbar-track{background:0 0}.list:not(.dark)::-webkit-scrollbar-thumb{border-color:var(--theme)}}</style></noscript><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/katex@0.16.2/dist/katex.min.css integrity=sha384-bYdxxUwYipFNohQlHt0bjN/LCpueqWz13HufFEV1SUatKs1cm4L6fFgCi1jT643X crossorigin=anonymous><script defer src=https://cdn.jsdelivr.net/npm/katex@0.16.2/dist/katex.min.js integrity=sha384-Qsn9KnoKISj6dI8g7p1HBlNpVx0I8p1SvlwOldgi3IorMle61nQy4zEahWYtljaz crossorigin=anonymous></script><script defer src=https://cdn.jsdelivr.net/npm/katex@0.16.2/dist/contrib/auto-render.min.js integrity=sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05 crossorigin=anonymous></script><script>document.addEventListener("DOMContentLoaded",function(){renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:!0},{left:"$",right:"$",display:!1},{left:"\\(",right:"\\)",display:!1},{left:"\\[",right:"\\]",display:!0}],throwOnError:!1})})</script><meta property="og:url" content="https://litjohn.github.io/posts/about-distillation/"><meta property="og:site_name" content="正确即是废话，废话亦是正确"><meta property="og:title" content="数据合成与蒸馏"><meta property="og:description" content="曾有一些神秘莫名人物指责广泛应用的 api 黑盒数据合成（广义“蒸馏”），他们声称这是“盗窃”和不光彩的行为。
+为了回应他们的这种污蔑，请让我们先来考虑下面的问题：
+人是否具备学习外部语料以获得知识/技能的权利？
+举个例子：一本教科书，作者拥有版权。读者是否可以阅读它以学会其中含有的知识/技能？
+或者，一段 Claude 输出的文本，用户是否可以学习它？是否可以将 Claude 用于教育领域？
+如果你的答案竟然是“不能”，我建议你立刻退学，或者将你高等教育中习得的技能还给老师 ;)
+如果我们真正达成了共识，又请观察下面这个问题：
+既然人可以学习，那么机器凭什么不能呢？
+我认为是没什么不能的。毕竟 A\ 等头部 AI 厂商从网上爬取语料训练的时候可是这么说的，我不过是复读他们的原话罢了。
+如果你认为不能，让我来猜猜你是怎么想的：
+版权。未经许可的使用构成侵权。 那么让我们来考察一下：A\ 是美利坚合众国企业。它是否具备版权，遵循美国法律和司法解释/既有判例。
+在美国各地已有的版权法实践中，AI 的输出内容被认为不具备任何版权而直接进入公有领域。从版权/著作权角度主张所有权是站不住脚的。对这些内容的使用自然不需许可。
+并且，各家的 ToS 中明确声明转让一切（可能的）权利至生成这些内容的用户手中。
+ToS 中规定“不得用于竞品开发”。 我们知道，ToS 的效力归属于合同法。而合同法是归属于各州的法律。
+在美国，联邦高于各州。联邦《版权法》明确规定不得主张的所有权，各州合同法也不得主张这种所有权存在。
+更何况，ToS 中明确转让了“一切权利（或可能的权利）”。所以这个禁止条款是非常可疑的。
+美国司法实践中，ToS 并不一定具备完全的效力。作为附加格式条款和常常的霸王条款，它非常容易因为显失公平而被削弱甚至宣布无效。
+哪怕我们退一步来说，假设 A\ 可以拒绝将这些输出用于竞品开发。但是在诉讼或者商业仲裁中，提起诉讼的一方需要承担举证责任。如果不能强有力的证明这些内容被用于某个神秘模型的预训练过程，这种诉讼或仲裁请求就是无效的。
+“搭便车”（不正当竞争 / 商业寄生） 这种理论实在站不住脚。API 调用是付了钱的，而且是按原厂商自己定的商业价格付的，这叫公平交易，不叫白嫖。头部厂商当年爬全网数据时，给维基百科、Reddit、GitHub 的创作者分过哪怕一分钱的“研发成本”吗？现在自己成了巨人，就不许别人站肩膀了？
+拿‘人类看书学习’和‘机器蒸馏’做类比是偷换概念。AI 蒸馏可以在短时间内获得无限可复制的竞争能力。 头部厂商在法庭上为自己辩护（如 OpenAI 应对《纽约时报》诉讼）时，恰恰一直在强调“AI 训练就等同于人类阅读和学习（Transformative Use / 转换性使用）”。如果“规模不同”能推翻“学习权”，那头部厂商爬全网数据在先，他们自己就先违法了。
+商业秘密与逆向工程 公开售卖的服务，其公开输出怎么能叫“商业秘密”？如果一家餐厅把菜卖给顾客，顾客吃出里面有花椒和八角，回家自己炒了一盘一样的，这也算侵犯商业秘密和逆向工程吗？只要没有黑进你的服务器偷权重，仅仅观察公开的黑盒输出，在法律上很难被界定为窃取商业秘密。
+更进一步的，哪怕我们做最不利假设：黑盒数据合成属于逆向工程。但是按照美国最高法院判例、商业秘密法原则以及芯片/软件行业的成文法传统，对合法购买的公开商品进行逆向工程以理解其原理、开发竞品或实现互操作，本身就是美国联邦法律赋予开发者的正当权利！
+这些有史可查。著名的 Sega v. Accolade (1992) 和 Sony v. Connectix (2000) 案、经典的 Kewanee Oil Co. v. Bicron Corp. (1974) 和 Bonito Boats (1989) 案。美国 1984 年《半导体芯片保护法》（SCPA，对应 17 U.S.C. § 906）也专门有一个条款叫“逆向工程豁免”。"><meta property="og:locale" content="zh-cn"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2026-12-07T19:10:10+08:00"><meta property="article:modified_time" content="2026-12-07T19:10:10+08:00"><meta name=twitter:card content="summary"><meta name=twitter:title content="数据合成与蒸馏"><meta name=twitter:description content="曾有一些神秘莫名人物指责广泛应用的 api 黑盒数据合成（广义“蒸馏”），他们声称这是“盗窃”和不光彩的行为。
+
+为了回应他们的这种污蔑，请让我们先来考虑下面的问题：
+
+人是否具备学习外部语料以获得知识/技能的权利？
+举个例子：一本教科书，作者拥有版权。读者是否可以阅读它以学会其中含有的知识/技能？
+或者，一段 Claude 输出的文本，用户是否可以学习它？是否可以将 Claude 用于教育领域？
+
+如果你的答案竟然是“不能”，我建议你立刻退学，或者将你高等教育中习得的技能还给老师 ;)
+如果我们真正达成了共识，又请观察下面这个问题：
+
+既然人可以学习，那么机器凭什么不能呢？
+
+我认为是没什么不能的。毕竟 A\ 等头部 AI 厂商从网上爬取语料训练的时候可是这么说的，我不过是复读他们的原话罢了。
+如果你认为不能，让我来猜猜你是怎么想的：
+
+版权。未经许可的使用构成侵权。
+
+那么让我们来考察一下：A\ 是美利坚合众国企业。它是否具备版权，遵循美国法律和司法解释/既有判例。
+在美国各地已有的版权法实践中，AI 的输出内容被认为不具备任何版权而直接进入公有领域。从版权/著作权角度主张所有权是站不住脚的。对这些内容的使用自然不需许可。
+并且，各家的 ToS 中明确声明转让一切（可能的）权利至生成这些内容的用户手中。
+
+ToS 中规定“不得用于竞品开发”。
+
+我们知道，ToS 的效力归属于合同法。而合同法是归属于各州的法律。
+在美国，联邦高于各州。联邦《版权法》明确规定不得主张的所有权，各州合同法也不得主张这种所有权存在。
+更何况，ToS 中明确转让了“一切权利（或可能的权利）”。所以这个禁止条款是非常可疑的。
+美国司法实践中，ToS 并不一定具备完全的效力。作为附加格式条款和常常的霸王条款，它非常容易因为显失公平而被削弱甚至宣布无效。
+哪怕我们退一步来说，假设 A\ 可以拒绝将这些输出用于竞品开发。但是在诉讼或者商业仲裁中，提起诉讼的一方需要承担举证责任。如果不能强有力的证明这些内容被用于某个神秘模型的预训练过程，这种诉讼或仲裁请求就是无效的。
+
+
+“搭便车”（不正当竞争 / 商业寄生）
+
+这种理论实在站不住脚。API 调用是付了钱的，而且是按原厂商自己定的商业价格付的，这叫公平交易，不叫白嫖。头部厂商当年爬全网数据时，给维基百科、Reddit、GitHub 的创作者分过哪怕一分钱的“研发成本”吗？现在自己成了巨人，就不许别人站肩膀了？
+
+拿‘人类看书学习’和‘机器蒸馏’做类比是偷换概念。AI 蒸馏可以在短时间内获得无限可复制的竞争能力。
+
+头部厂商在法庭上为自己辩护（如 OpenAI 应对《纽约时报》诉讼）时，恰恰一直在强调“AI 训练就等同于人类阅读和学习（Transformative Use / 转换性使用）”。如果“规模不同”能推翻“学习权”，那头部厂商爬全网数据在先，他们自己就先违法了。
+
+商业秘密与逆向工程
+
+公开售卖的服务，其公开输出怎么能叫“商业秘密”？如果一家餐厅把菜卖给顾客，顾客吃出里面有花椒和八角，回家自己炒了一盘一样的，这也算侵犯商业秘密和逆向工程吗？只要没有黑进你的服务器偷权重，仅仅观察公开的黑盒输出，在法律上很难被界定为窃取商业秘密。
+更进一步的，哪怕我们做最不利假设：黑盒数据合成属于逆向工程。但是按照美国最高法院判例、商业秘密法原则以及芯片/软件行业的成文法传统，对合法购买的公开商品进行逆向工程以理解其原理、开发竞品或实现互操作，本身就是美国联邦法律赋予开发者的正当权利！
+这些有史可查。著名的 Sega v. Accolade (1992) 和 Sony v. Connectix (2000) 案、经典的 Kewanee Oil Co. v. Bicron Corp. (1974) 和 Bonito Boats (1989) 案。美国 1984 年《半导体芯片保护法》（SCPA，对应 17 U.S.C. § 906）也专门有一个条款叫“逆向工程豁免”。"><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Posts","item":"https://litjohn.github.io/posts/"},{"@type":"ListItem","position":2,"name":"数据合成与蒸馏","item":"https://litjohn.github.io/posts/about-distillation/"}]}</script><script type=application/ld+json>{"@context":"https://schema.org","@type":"BlogPosting","headline":"数据合成与蒸馏","name":"数据合成与蒸馏","description":"曾有一些神秘莫名人物指责广泛应用的 api 黑盒数据合成（广义“蒸馏”），他们声称这是“盗窃”和不光彩的行为。\n为了回应他们的这种污蔑，请让我们先来考虑下面的问题：\n人是否具备学习外部语料以获得知识/技能的权利？\n举个例子：一本教科书，作者拥有版权。读者是否可以阅读它以学会其中含有的知识/技能？\n或者，一段 Claude 输出的文本，用户是否可以学习它？是否可以将 Claude 用于教育领域？\n如果你的答案竟然是“不能”，我建议你立刻退学，或者将你高等教育中习得的技能还给老师 ;)\n如果我们真正达成了共识，又请观察下面这个问题：\n既然人可以学习，那么机器凭什么不能呢？\n我认为是没什么不能的。毕竟 A\\ 等头部 AI 厂商从网上爬取语料训练的时候可是这么说的，我不过是复读他们的原话罢了。\n如果你认为不能，让我来猜猜你是怎么想的：\n版权。未经许可的使用构成侵权。 那么让我们来考察一下：A\\ 是美利坚合众国企业。它是否具备版权，遵循美国法律和司法解释/既有判例。\n在美国各地已有的版权法实践中，AI 的输出内容被认为不具备任何版权而直接进入公有领域。从版权/著作权角度主张所有权是站不住脚的。对这些内容的使用自然不需许可。\n并且，各家的 ToS 中明确声明转让一切（可能的）权利至生成这些内容的用户手中。\nToS 中规定“不得用于竞品开发”。 我们知道，ToS 的效力归属于合同法。而合同法是归属于各州的法律。\n在美国，联邦高于各州。联邦《版权法》明确规定不得主张的所有权，各州合同法也不得主张这种所有权存在。\n更何况，ToS 中明确转让了“一切权利（或可能的权利）”。所以这个禁止条款是非常可疑的。\n美国司法实践中，ToS 并不一定具备完全的效力。作为附加格式条款和常常的霸王条款，它非常容易因为显失公平而被削弱甚至宣布无效。\n哪怕我们退一步来说，假设 A\\ 可以拒绝将这些输出用于竞品开发。但是在诉讼或者商业仲裁中，提起诉讼的一方需要承担举证责任。如果不能强有力的证明这些内容被用于某个神秘模型的预训练过程，这种诉讼或仲裁请求就是无效的。\n“搭便车”（不正当竞争 / 商业寄生） 这种理论实在站不住脚。API 调用是付了钱的，而且是按原厂商自己定的商业价格付的，这叫公平交易，不叫白嫖。头部厂商当年爬全网数据时，给维基百科、Reddit、GitHub 的创作者分过哪怕一分钱的“研发成本”吗？现在自己成了巨人，就不许别人站肩膀了？\n拿‘人类看书学习’和‘机器蒸馏’做类比是偷换概念。AI 蒸馏可以在短时间内获得无限可复制的竞争能力。 头部厂商在法庭上为自己辩护（如 OpenAI 应对《纽约时报》诉讼）时，恰恰一直在强调“AI 训练就等同于人类阅读和学习（Transformative Use / 转换性使用）”。如果“规模不同”能推翻“学习权”，那头部厂商爬全网数据在先，他们自己就先违法了。\n商业秘密与逆向工程 公开售卖的服务，其公开输出怎么能叫“商业秘密”？如果一家餐厅把菜卖给顾客，顾客吃出里面有花椒和八角，回家自己炒了一盘一样的，这也算侵犯商业秘密和逆向工程吗？只要没有黑进你的服务器偷权重，仅仅观察公开的黑盒输出，在法律上很难被界定为窃取商业秘密。\n更进一步的，哪怕我们做最不利假设：黑盒数据合成属于逆向工程。但是按照美国最高法院判例、商业秘密法原则以及芯片/软件行业的成文法传统，对合法购买的公开商品进行逆向工程以理解其原理、开发竞品或实现互操作，本身就是美国联邦法律赋予开发者的正当权利！\n这些有史可查。著名的 Sega v. Accolade (1992) 和 Sony v. Connectix (2000) 案、经典的 Kewanee Oil Co. v. Bicron Corp. (1974) 和 Bonito Boats (1989) 案。美国 1984 年《半导体芯片保护法》（SCPA，对应 17 U.S.C. § 906）也专门有一个条款叫“逆向工程豁免”。\n","keywords":[],"articleBody":"曾有一些神秘莫名人物指责广泛应用的 api 黑盒数据合成（广义“蒸馏”），他们声称这是“盗窃”和不光彩的行为。\n为了回应他们的这种污蔑，请让我们先来考虑下面的问题：\n人是否具备学习外部语料以获得知识/技能的权利？\n举个例子：一本教科书，作者拥有版权。读者是否可以阅读它以学会其中含有的知识/技能？\n或者，一段 Claude 输出的文本，用户是否可以学习它？是否可以将 Claude 用于教育领域？\n如果你的答案竟然是“不能”，我建议你立刻退学，或者将你高等教育中习得的技能还给老师 ;)\n如果我们真正达成了共识，又请观察下面这个问题：\n既然人可以学习，那么机器凭什么不能呢？\n我认为是没什么不能的。毕竟 A\\ 等头部 AI 厂商从网上爬取语料训练的时候可是这么说的，我不过是复读他们的原话罢了。\n如果你认为不能，让我来猜猜你是怎么想的：\n版权。未经许可的使用构成侵权。 那么让我们来考察一下：A\\ 是美利坚合众国企业。它是否具备版权，遵循美国法律和司法解释/既有判例。\n在美国各地已有的版权法实践中，AI 的输出内容被认为不具备任何版权而直接进入公有领域。从版权/著作权角度主张所有权是站不住脚的。对这些内容的使用自然不需许可。\n并且，各家的 ToS 中明确声明转让一切（可能的）权利至生成这些内容的用户手中。\nToS 中规定“不得用于竞品开发”。 我们知道，ToS 的效力归属于合同法。而合同法是归属于各州的法律。\n在美国，联邦高于各州。联邦《版权法》明确规定不得主张的所有权，各州合同法也不得主张这种所有权存在。\n更何况，ToS 中明确转让了“一切权利（或可能的权利）”。所以这个禁止条款是非常可疑的。\n美国司法实践中，ToS 并不一定具备完全的效力。作为附加格式条款和常常的霸王条款，它非常容易因为显失公平而被削弱甚至宣布无效。\n哪怕我们退一步来说，假设 A\\ 可以拒绝将这些输出用于竞品开发。但是在诉讼或者商业仲裁中，提起诉讼的一方需要承担举证责任。如果不能强有力的证明这些内容被用于某个神秘模型的预训练过程，这种诉讼或仲裁请求就是无效的。\n“搭便车”（不正当竞争 / 商业寄生） 这种理论实在站不住脚。API 调用是付了钱的，而且是按原厂商自己定的商业价格付的，这叫公平交易，不叫白嫖。头部厂商当年爬全网数据时，给维基百科、Reddit、GitHub 的创作者分过哪怕一分钱的“研发成本”吗？现在自己成了巨人，就不许别人站肩膀了？\n拿‘人类看书学习’和‘机器蒸馏’做类比是偷换概念。AI 蒸馏可以在短时间内获得无限可复制的竞争能力。 头部厂商在法庭上为自己辩护（如 OpenAI 应对《纽约时报》诉讼）时，恰恰一直在强调“AI 训练就等同于人类阅读和学习（Transformative Use / 转换性使用）”。如果“规模不同”能推翻“学习权”，那头部厂商爬全网数据在先，他们自己就先违法了。\n商业秘密与逆向工程 公开售卖的服务，其公开输出怎么能叫“商业秘密”？如果一家餐厅把菜卖给顾客，顾客吃出里面有花椒和八角，回家自己炒了一盘一样的，这也算侵犯商业秘密和逆向工程吗？只要没有黑进你的服务器偷权重，仅仅观察公开的黑盒输出，在法律上很难被界定为窃取商业秘密。\n更进一步的，哪怕我们做最不利假设：黑盒数据合成属于逆向工程。但是按照美国最高法院判例、商业秘密法原则以及芯片/软件行业的成文法传统，对合法购买的公开商品进行逆向工程以理解其原理、开发竞品或实现互操作，本身就是美国联邦法律赋予开发者的正当权利！\n这些有史可查。著名的 Sega v. Accolade (1992) 和 Sony v. Connectix (2000) 案、经典的 Kewanee Oil Co. v. Bicron Corp. (1974) 和 Bonito Boats (1989) 案。美国 1984 年《半导体芯片保护法》（SCPA，对应 17 U.S.C. § 906）也专门有一个条款叫“逆向工程豁免”。\n安全对齐与监管规避（“洗掉”安全护栏） 我会在下一篇文章中详细讲解这个。\n简而言之：“AI 安全”的主要推行者绝不是单个 AI 企业。单个 AI 企业既无能力更无权力。仅仅对用户重拳出击不是“AI 安全”，P(doom) 或者 x-risk 也不是 AI 安全。AI 安全是非常古典的、政治经济学的概念：就业与失业，社会保障、社会救济与财政成本，地缘政治与军事风险，正确的产业规划……\n将 AI 安全玄学化、神学化、科幻化，是非常不安全的。\nAI 安全的推行者一定是各个国家本身。各国充分有能力对任何开源厂商进行监管，更有能力用法律和执法机关制裁图谋不轨者。\n——如果国家主权都失去了能力，就没人有能力了。\n技术退化与“模型崩溃”（生态污染论） 不值一提的胡言乱语。模型是否崩溃是训练者的责任。训练者拥有技术决策的一切权力。\nA\\ 的 PR 实在是厉害啊，竟然有这么多人被他们洗脑了。\n你们知道“自由主义意识形态武器”吗？自由主义是可以作为一种武器而存在的。它的核心，就是将现实肢解粉碎为孤立僵死的静态碎片，并从中精挑细选一些对自己有利的碎屑出来，用以蒙蔽视听。\n有先哲在一个半世纪前就拆穿了这种武器的蒙蔽：\n离开这个商品交换领域或简单流通领域——“自然权利”最理想的伊甸园，在这里，占统治地位的只是自由、平等、所有权和边沁……\n……在这里，原来的货币所有者成了资本家，而劳动力所有者成了他的工人。一个昂首挺胸，趾高气昂；一个尾随于后，畏畏缩缩，像在市场上出卖了自己的皮，只有一个结局：给人家来鞣。\n而现在也是一样的：在人前显现的，是契约精神的伊甸园：在 GCP vertex AI 或者 AWS bedrock 的 dashboard 上，大家签订 ToS，一手交钱，一手交货，遵守 ToS 看上去是多么天经地义的事情啊！却没有人想过，在 A\\ 用以训练 Claude 的后厨里面，发生着怎样的事：\n他们公然违反版权法，下载盗版书籍；大批量收购二手书，扫描并销毁它们——其中有很多珍贵材料已然绝版……在面对人类知识的公地时，A\\ 从来不讲契约精神与道德。他们高呼这是“技术发展的必然代价”，认为自己进行的不过是“合理的使用”！\n甚至 A\\ 用以训练 Claude 的资金，他们的收入，有 6~7% 来源于封号不退款的不义之财。\n看到了这个过程的整体，难道还能说 ToS 是神圣不可侵犯的圣旨，A\\ 是“伟大的正义教派”吗？\n","wordCount":"149","inLanguage":"en","datePublished":"2026-12-07T19:10:10+08:00","dateModified":"2026-12-07T19:10:10+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://litjohn.github.io/posts/about-distillation/"},"publisher":{"@type":"Organization","name":"正确即是废话，废话亦是正确","logo":{"@type":"ImageObject","url":"https://litjohn.github.io/favicon.ico"}}}</script></head><body id=top><script>localStorage.getItem("pref-theme")==="dark"?document.body.classList.add("dark"):localStorage.getItem("pref-theme")==="light"?document.body.classList.remove("dark"):window.matchMedia("(prefers-color-scheme: dark)").matches&&document.body.classList.add("dark")</script><header class=header><nav class=nav><div class=logo><a href=https://litjohn.github.io/ accesskey=h title="正确即是废话，废话亦是正确 (Alt + H)">正确即是废话，废话亦是正确</a><div class=logo-switches><button id=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg id="moon" width="24" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg id="sun" width="24" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu><li><a href=https://litjohn.github.io/tags/ title=标签><span>标签</span></a></li><li><a href=https://litjohn.github.io/series/ title=系列><span>系列</span></a></li><li><a href=https://litjohn.github.io/archives/ title=归档><span>归档</span></a></li><li><a href=https://litjohn.github.io/search/ title="搜索 (Alt + /)" accesskey=/><span>搜索</span></a></li></ul></nav></header><main class=main><article class=post-single><header class=post-header><h1 class="post-title entry-hint-parent">数据合成与蒸馏</h1><div class=post-meta><span title='2026-12-07 19:10:10 +0800 +0800'>December 7, 2026</span></div></header><div class=post-content><p>曾有一些神秘莫名人物指责广泛应用的 api 黑盒数据合成（广义“蒸馏”），他们声称这是“盗窃”和不光彩的行为。</p><hr><p>为了回应他们的这种污蔑，请让我们先来考虑下面的问题：</p><blockquote><p>人是否具备学习外部语料以获得知识/技能的权利？</p></blockquote><p>举个例子：一本教科书，作者拥有版权。读者是否可以阅读它以学会其中含有的知识/技能？</p><p>或者，一段 Claude 输出的文本，用户是否可以学习它？是否可以将 Claude 用于教育领域？</p><hr><p>如果你的答案竟然是“不能”，我建议你立刻退学，或者将你高等教育中习得的技能还给老师 ;)</p><p>如果我们真正达成了共识，又请观察下面这个问题：</p><blockquote><p>既然人可以学习，那么机器凭什么不能呢？</p></blockquote><hr><p>我认为是没什么不能的。毕竟 A\ 等头部 AI 厂商从网上爬取语料训练的时候可是这么说的，我不过是复读他们的原话罢了。</p><p>如果你认为不能，让我来猜猜你是怎么想的：</p><ol><li>版权。未经许可的使用构成侵权。</li></ol><p>那么让我们来考察一下：A\ 是美利坚合众国企业。它是否具备版权，遵循美国法律和司法解释/既有判例。</p><p>在美国各地已有的版权法实践中，AI 的输出内容被认为不具备任何版权而直接进入公有领域。从版权/著作权角度主张所有权是站不住脚的。对这些内容的使用自然不需许可。</p><p>并且，各家的 ToS 中明确声明转让一切（可能的）权利至生成这些内容的用户手中。</p><ol start=2><li>ToS 中规定“不得用于竞品开发”。</li></ol><p>我们知道，ToS 的效力归属于合同法。而合同法是归属于各州的法律。</p><p>在美国，联邦高于各州。联邦《版权法》明确规定不得主张的所有权，各州合同法也不得主张这种所有权存在。</p><p>更何况，ToS 中明确转让了“一切权利（或可能的权利）”。所以这个禁止条款是非常可疑的。</p><p>美国司法实践中，ToS 并不一定具备完全的效力。作为附加格式条款和常常的霸王条款，它非常容易因为显失公平而被削弱甚至宣布无效。</p><p>哪怕我们退一步来说，假设 A\ 可以拒绝将这些输出用于竞品开发。但是在诉讼或者商业仲裁中，提起诉讼的一方需要承担举证责任。如果不能强有力的证明这些内容被用于某个神秘模型的预训练过程，这种诉讼或仲裁请求就是无效的。</p><hr><ol start=3><li>“搭便车”（不正当竞争 / 商业寄生）</li></ol><p>这种理论实在站不住脚。API 调用是付了钱的，而且是按原厂商自己定的商业价格付的，这叫公平交易，不叫白嫖。头部厂商当年爬全网数据时，给维基百科、Reddit、GitHub 的创作者分过哪怕一分钱的“研发成本”吗？现在自己成了巨人，就不许别人站肩膀了？</p><ol start=4><li>拿‘人类看书学习’和‘机器蒸馏’做类比是偷换概念。AI 蒸馏可以在短时间内获得无限可复制的竞争能力。</li></ol><p>头部厂商在法庭上为自己辩护（如 OpenAI 应对《纽约时报》诉讼）时，恰恰一直在强调“AI 训练就等同于人类阅读和学习（Transformative Use / 转换性使用）”。如果“规模不同”能推翻“学习权”，那头部厂商爬全网数据在先，他们自己就先违法了。</p><ol start=5><li>商业秘密与逆向工程</li></ol><p>公开售卖的服务，其公开输出怎么能叫“商业秘密”？如果一家餐厅把菜卖给顾客，顾客吃出里面有花椒和八角，回家自己炒了一盘一样的，这也算侵犯商业秘密和逆向工程吗？只要没有黑进你的服务器偷权重，仅仅观察公开的黑盒输出，在法律上很难被界定为窃取商业秘密。</p><p>更进一步的，哪怕我们做最不利假设：黑盒数据合成属于逆向工程。但是按照美国最高法院判例、商业秘密法原则以及芯片/软件行业的成文法传统，对合法购买的公开商品进行逆向工程以理解其原理、开发竞品或实现互操作，本身就是美国联邦法律赋予开发者的正当权利！</p><p>这些有史可查。著名的 Sega v. Accolade (1992) 和 Sony v. Connectix (2000) 案、经典的 Kewanee Oil Co. v. Bicron Corp. (1974) 和 Bonito Boats (1989) 案。美国 1984 年《半导体芯片保护法》（SCPA，对应 17 U.S.C. § 906）也专门有一个条款叫“逆向工程豁免”。</p><ol start=6><li>安全对齐与监管规避（“洗掉”安全护栏）</li></ol><p>我会在下一篇文章中详细讲解这个。</p><p>简而言之：“AI 安全”的主要推行者绝不是单个 AI 企业。单个 AI 企业既无能力更无权力。仅仅对用户重拳出击不是“AI 安全”，P(doom) 或者 x-risk 也不是 AI 安全。AI 安全是非常古典的、政治经济学的概念：就业与失业，社会保障、社会救济与财政成本，地缘政治与军事风险，正确的产业规划……</p><p>将 AI 安全玄学化、神学化、科幻化，是非常不安全的。</p><p>AI 安全的推行者一定是各个国家本身。各国充分有能力对任何开源厂商进行监管，更有能力用法律和执法机关制裁图谋不轨者。</p><p>——如果国家主权都失去了能力，就没人有能力了。</p><ol start=7><li>技术退化与“模型崩溃”（生态污染论）</li></ol><p>不值一提的胡言乱语。模型是否崩溃是训练者的责任。训练者拥有技术决策的一切权力。</p><hr><p>A\ 的 PR 实在是厉害啊，竟然有这么多人被他们洗脑了。</p><p>你们知道“自由主义意识形态武器”吗？自由主义是可以作为一种武器而存在的。它的核心，就是将现实肢解粉碎为孤立僵死的静态碎片，并从中精挑细选一些对自己有利的碎屑出来，用以蒙蔽视听。</p><p>有先哲在一个半世纪前就拆穿了这种武器的蒙蔽：</p><blockquote><p>离开这个商品交换领域或简单流通领域——“自然权利”最理想的伊甸园，在这里，占统治地位的只是自由、平等、所有权和边沁……<br>……在这里，原来的货币所有者成了资本家，而劳动力所有者成了他的工人。一个昂首挺胸，趾高气昂；一个尾随于后，畏畏缩缩，像在市场上出卖了自己的皮，只有一个结局：给人家来鞣。</p></blockquote><p>而现在也是一样的：在人前显现的，是契约精神的伊甸园：在 GCP vertex AI 或者 AWS bedrock 的 dashboard 上，大家签订 ToS，一手交钱，一手交货，遵守 ToS 看上去是多么天经地义的事情啊！却没有人想过，在 A\ 用以训练 Claude 的后厨里面，发生着怎样的事：</p><p>他们公然违反版权法，下载盗版书籍；大批量收购二手书，扫描并销毁它们——其中有很多珍贵材料已然绝版……在面对人类知识的公地时，A\ 从来不讲契约精神与道德。他们高呼这是“技术发展的必然代价”，认为自己进行的不过是“合理的使用”！</p><p>甚至 A\ 用以训练 Claude 的资金，他们的收入，有 6~7% 来源于封号不退款的不义之财。</p><p>看到了这个过程的整体，难道还能说 ToS 是神圣不可侵犯的圣旨，A\ 是“伟大的正义教派”吗？</p></div><footer class=post-footer><ul class=post-tags></ul></footer></article></main><footer class=footer><span>&copy; 2026 <a href=https://litjohn.github.io/>正确即是废话，废话亦是正确</a></span> ·
+<span>Powered by
+<a href=https://gohugo.io/ rel="noopener noreferrer" target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top aria-label="go to top" title="Go to Top (Alt + G)" class=top-link id=top-link accesskey=g><svg viewBox="0 0 12 6" fill="currentColor"><path d="M12 6H0l6-6z"/></svg>
+</a><script>let menu=document.getElementById("menu");menu&&(menu.scrollLeft=localStorage.getItem("menu-scroll-position"),menu.onscroll=function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)}),document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var t=this.getAttribute("href").substr(1);window.matchMedia("(prefers-reduced-motion: reduce)").matches?document.querySelector(`[id='${decodeURIComponent(t)}']`).scrollIntoView():document.querySelector(`[id='${decodeURIComponent(t)}']`).scrollIntoView({behavior:"smooth"}),t==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${t}`)})})</script><script>var mybutton=document.getElementById("top-link");window.onscroll=function(){document.body.scrollTop>800||document.documentElement.scrollTop>800?(mybutton.style.visibility="visible",mybutton.style.opacity="1"):(mybutton.style.visibility="hidden",mybutton.style.opacity="0")}</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{document.body.className.includes("dark")?(document.body.classList.remove("dark"),localStorage.setItem("pref-theme","light")):(document.body.classList.add("dark"),localStorage.setItem("pref-theme","dark"))})</script></body></html>
